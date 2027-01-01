@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "com.duelplane.battle",
+    "id": "com.panzui.planebattle",
     "restype": "quick_app",
     "name": "一起打飞机",
     "description": "经典飞机大战玩法 加入astrolink联机功能和人机功能 设置里面还要一些可以联机的时候整蛊同学的功能 来打一发试试吧",
@@ -10,7 +10,7 @@
       "media/Doubao_ee18aecf-c81a-47db-9eba-07bbff4173cd.png"
     ],
     "icon": "media/Doubao_360f24bf-c5d8-4195-9373-6d2de11e8d55.webp",
-    "cover": "media/Doubao_faa33ec5-7497-45c5-ab82-75c9030714ce.webp",
+    "cover": "media/Doubao_558e23a0-3b81-4c0b-85b2-9da5f26e19e7.png",
     "author": [
       {
         "name": "panzui",
@@ -22,27 +22,27 @@
   "downloads": {
     "xmb10p": {
       "version": "1.0.21",
-      "file_name": "downloads/一起打飞机-1.0.21-正式签名-20261227.rpk",
+      "file_name": "downloads/一起打飞机-1.0.21-gameplay-panzui-20270101.rpk",
       "versionCode": 22
     },
     "xmb11nfc": {
       "version": "1.0.21",
-      "file_name": "downloads/一起打飞机-1.0.21-正式签名-20261227.rpk",
+      "file_name": "downloads/一起打飞机-1.0.21-gameplay-panzui-20270101.rpk",
       "versionCode": 22
     },
     "xmb11": {
       "version": "1.0.21",
-      "file_name": "downloads/一起打飞机-1.0.21-正式签名-20261227.rpk",
+      "file_name": "downloads/一起打飞机-1.0.21-gameplay-panzui-20270101.rpk",
       "versionCode": 22
     },
     "xmb10": {
       "version": "1.0.21",
-      "file_name": "downloads/一起打飞机-1.0.21-正式签名-20261227.rpk",
+      "file_name": "downloads/一起打飞机-1.0.21-gameplay-panzui-20270101.rpk",
       "versionCode": 22
     },
     "xmb10nfc": {
       "version": "1.0.21",
-      "file_name": "downloads/一起打飞机-1.0.21-正式签名-20261227.rpk",
+      "file_name": "downloads/一起打飞机-1.0.21-gameplay-panzui-20270101.rpk",
       "versionCode": 22
     }
   },
