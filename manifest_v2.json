@@ -5,7 +5,7 @@
     "name": "一起打飞机",
     "description": "经典飞机大战玩法 加入astrolink联机功能和人机功能 设置里面还要一些可以联机的时候整蛊同学的功能 来打一发试试吧",
     "preview": [
-      "media/Doubao_15fccdd1-f2c6-4d49-9e46-6fe4cf4bddbe.webp",
+      "media/Doubao_da197c86-8e86-42fb-8141-eb4b976ce544.webp",
       "media/Doubao_e2a8604f-839c-4401-b749-e27c6a91f44b.webp",
       "media/Doubao_ee18aecf-c81a-47db-9eba-07bbff4173cd.png"
     ],
@@ -46,5 +46,18 @@
       "versionCode": 22
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
 }
